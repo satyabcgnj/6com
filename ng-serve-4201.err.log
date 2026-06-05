@@ -1,0 +1,21 @@
+- Generating browser application bundles (phase: setup)...
+√ Browser application bundle generation complete.
+
+./src/app/pages/home/home.component.scss?ngResource - Warning: Module Warning (from ./node_modules/postcss-loader/dist/cjs.js):
+Warning
+
+(447:3) autoprefixer: end value has mixed support, consider using flex-end instead
+
+Warning: D:\Angualr\6com\src\app\services\common.service.ts depends on 'sweetalert2'. CommonJS or AMD dependencies can cause optimization bailouts.
+For more info see: https://angular.io/guide/build#configuring-commonjs-dependencies
+
+
+√ Browser application bundle generation complete.
+
+Error: Module not found: Error: Can't resolve 'D:/Angualr/6com/src/app/pages/careers/careers.component.scss?ngResource' in 'D:\Angualr\6com'
+
+Error: The loader "D:/Angualr/6com/src/app/pages/careers/careers.component.scss" didn't return a string.
+
+
+√ Browser application bundle generation complete.
+√ Browser application bundle generation complete.

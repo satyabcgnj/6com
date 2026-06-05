@@ -1,122 +1,346 @@
-.case-studies {
-  position  : relative;
-  padding   : 80px 0;
-  background: #f3f3f1;
-  overflow  : hidden;
+.why-join-us,
+.open-positions {
+  overflow: hidden;
 
-  .title {
-    position        : relative;
-    text-align      : center;
-    font-size       : clamp(60px, 5vw, 160px);
-    font-weight     : 700;
-    line-height     : 1;
-    // margin-bottom   : 120px;
-    transform-origin: top top;
-    will-change     : transform;
-    z-index         : 0;
-  }
+  .heading {
+    max-width: 820px;
+    margin: 0 auto 56px;
 
-
-  .grid {
-    column-count: 2;
-    column-gap  : 60px;
-    width       : 88%;
-    margin      : auto;
-    position    : relative;
-    z-index     : 9;
-    text-align  : -webkit-center;
-  }
-
-  /* CARD */
-  .card {
-    display      : inline-block;
-    margin-bottom: 120px;
-    break-inside : avoid;
-    background   : #fff;
-    border       : 1px solid #e6dccf;
-    padding      : 20px;
-    transition   : transform .3s ease;
-  }
-
-  .card:hover {
-    transform: translateY(-8px);
-  }
-
-  .image-box {
-    width   : 100%;
-    overflow: hidden;
-  }
-
-  .image-box img {
-    width     : 100%;
-    height    : 100%;
-    object-fit: cover;
-    display   : block;
-    transition: .5s ease;
-  }
-
-  .card:hover img {
-    transform: scale(1.05);
-  }
-
-  .card.small .image-box {
-    height   : 320px;
-    max-width: 460px;
-  }
-
-  .card.large .image-box {
-    max-width: 520px;
-  }
-
-  .content {
-    padding-top: 14px;
-
-    .top {
-      display        : flex;
-      justify-content: space-between;
-      gap            : 20px;
-
-      h3 {
-        font-size: 26px;
-        margin   : 10px 0;
-      }
-
-      .year {
-        font-size: 14px;
-      }
-    }
-
-    .tags {
-      margin-top: 12px;
-      text-align: start;
-
-      span {
-        font-size    : 14px;
-        padding      : 6px 18px;
-        border-radius: 30px;
-        border       : 1px solid #d6cfc1;
-        background   : #f8f2e7;
-        margin-right : 8px;
-      }
-    }
-  }
-
-  @media (max-width: 768px) {
-
-    padding: 100px 0;
-
-    .grid {
-      column-count: 1;
-      width       : 92%;
+    .tag {
+      display: inline-flex;
+      margin-bottom: 18px;
     }
 
     .title {
-      margin-bottom: 70px;
+      margin: 0 0 18px;
     }
 
-    .card.small .image-box,
-    .card.large .image-box {
-      height: 280px;
+    .desc {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.8;
+    }
+  }
+}
+
+.why-join-us {
+  padding: 100px 0;
+  background: #faf9f6;
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .benefit-card {
+    height: 100%;
+    background: #ffffff;
+    border: 1px solid #e8dfd4;
+    padding: 34px 26px;
+    border-radius: 8px;
+    transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+
+    &:hover {
+      transform: translateY(-8px);
+      border-color: var(--color-primary);
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.07);
+
+      .icon-box {
+        background: var(--color-secondary);
+      }
+    }
+
+    .icon-box {
+      width: 62px;
+      height: 62px;
+      background: var(--color-primary);
+      color: var(--color-black);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      border-radius: 50%;
+      margin-bottom: 24px;
+      transition: background 0.35s ease;
+    }
+
+    h3 {
+      font-size: 21px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #252522;
+      margin: 0 0 12px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #666666;
+      line-height: 1.7;
+      margin: 0;
+    }
+  }
+}
+
+.open-positions {
+  padding: 100px 0;
+  background: #ffffff;
+
+  .jobs-list {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .job-card {
+    border: 1px solid #e8dfd4;
+    border-radius: 8px;
+    background: #fbfaf7;
+    overflow: hidden;
+    transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+
+    &.expanded {
+      background: #ffffff;
+      border-color: var(--color-primary);
+      box-shadow: 0 16px 42px rgba(0, 0, 0, 0.06);
+
+      .job-header h3 {
+        color: #252522;
+      }
+    }
+
+    &:hover {
+      border-color: var(--color-primary);
+    }
+  }
+
+  .job-header {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 28px 34px;
+    cursor: pointer;
+    text-align: left;
+
+    &:focus-visible {
+      outline: 3px solid rgba(169, 225, 255, 0.75);
+      outline-offset: -3px;
+    }
+  }
+
+  .job-main-info {
+    min-width: 0;
+  }
+
+  .job-dept {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #716a61;
+    margin-bottom: 8px;
+  }
+
+  h3 {
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0 0 12px;
+    color: #252522;
+  }
+
+  .job-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    color: #666666;
+    font-size: 14px;
+
+    span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    i {
+      color: var(--color-primary);
+      font-size: 13px;
+    }
+  }
+
+  .toggle-btn {
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #e8dfd4;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #252522;
+    transition: background 0.3s ease, border-color 0.3s ease;
+  }
+
+  .job-header:hover .toggle-btn,
+  .job-card.expanded .toggle-btn {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+  }
+
+  .job-details {
+    border-top: 1px solid #f1ece4;
+  }
+
+  .details-content {
+    padding: 32px 34px 38px;
+  }
+
+  .job-desc {
+    max-width: 920px;
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+
+  .requirements-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+  }
+
+  .requirements-box {
+    margin-bottom: 24px;
+
+    h4 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #252522;
+      margin-bottom: 14px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0;
+    }
+
+    li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 10px;
+      font-size: 15px;
+      color: #555555;
+      line-height: 1.65;
+
+      &::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--color-primary);
+        position: absolute;
+        left: 0;
+        top: 9px;
+      }
+    }
+  }
+
+  .apply-action {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 8px;
+  }
+
+  .btn-group-custom {
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 1199px) {
+  .why-join-us {
+    .benefits-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .why-join-us,
+  .open-positions {
+    padding: 60px 0;
+
+    .heading {
+      margin-bottom: 36px;
+
+      .desc {
+        font-size: 15px;
+      }
+    }
+  }
+
+  .why-join-us {
+    .benefits-grid {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .benefit-card {
+      padding: 28px 22px;
+    }
+  }
+
+  .open-positions {
+    .jobs-list {
+      gap: 16px;
+    }
+
+    .job-header {
+      padding: 22px;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    h3 {
+      font-size: 21px;
+    }
+
+    .job-meta {
+      gap: 10px 14px;
+    }
+
+    .toggle-btn {
+      width: 40px;
+      height: 40px;
+    }
+
+    .details-content {
+      padding: 24px 22px 30px;
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .open-positions {
+    .job-header {
+      flex-direction: column;
+    }
+
+    .toggle-btn {
+      align-self: flex-end;
     }
   }
 }

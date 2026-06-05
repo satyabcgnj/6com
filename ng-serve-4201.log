@@ -1,0 +1,80 @@
+
+> 6com@0.0.0 start
+> ng serve --host localhost --port 4201
+
+
+Initial Chunk Files                                                        | Names                                                        |  Raw Size
+vendor.js                                                                  | vendor                                                       |   3.45 MB |
+styles.css, styles.js                                                      | styles                                                       | 467.37 kB |
+polyfills.js                                                               | polyfills                                                    | 318.05 kB |
+main.js                                                                    | main                                                         | 164.60 kB |
+runtime.js                                                                 | runtime                                                      |  12.62 kB |
+scripts.js                                                                 | scripts                                                      |   2.05 kB |
+
+| Initial Total                                                |   4.40 MB
+
+Lazy Chunk Files                                                           | Names                                                        |  Raw Size
+src_app_pages_home_home_module_ts.js                                       | pages-home-home-module                                       | 311.32 kB |
+src_app_pages_blog-details_blog-details_module_ts.js                       | pages-blog-details-blog-details-module                       |  87.60 kB |
+src_app_pages_careers_careers_module_ts.js                                 | pages-careers-careers-module                                 |  47.23 kB |
+src_app_pages_contactus_contactus_module_ts.js                             | pages-contactus-contactus-module                             |  39.93 kB |
+src_app_pages_aboutus_aboutus_module_ts.js                                 | pages-aboutus-aboutus-module                                 |  37.86 kB |
+src_app_pages_services_enterprise_communication_communication_module_ts.js | pages-services-enterprise-communication-communication-module |  34.38 kB |
+src_app_pages_services_user_experience_experience_module_ts.js             | pages-services-user-experience-experience-module             |  34.09 kB |
+src_app_pages_services_digital_product_product_module_ts.js                | pages-services-digital-product-product-module                |  34.02 kB |
+src_app_pages_services_digital_colud_colud_module_ts.js                    | pages-services-digital-colud-colud-module                    |  34.01 kB |
+src_app_pages_services_digital_application_application_module_ts.js        | pages-services-digital-application-application-module        |  33.75 kB |
+src_app_pages_services_staffing_dedicated_dedicated_module_ts.js           | pages-services-staffing-dedicated-dedicated-module           |  33.65 kB |
+src_app_pages_services_enterprise_workflow_workflow_module_ts.js           | pages-services-enterprise-workflow-workflow-module           |  33.64 kB |
+src_app_pages_services_staffing_strategic_strategic_module_ts.js           | pages-services-staffing-strategic-strategic-module           |  33.56 kB |
+src_app_pages_services_enterprise_lead_lead_module_ts.js                   | pages-services-enterprise-lead-lead-module                   |  33.40 kB |
+src_app_pages_services_user_corporate_corporate_module_ts.js               | pages-services-user-corporate-corporate-module               |  33.34 kB |
+src_app_pages_services_staffing_agile_agile_module_ts.js                   | pages-services-staffing-agile-agile-module                   |  33.27 kB |
+src_app_pages_services_user_digital_digital_module_ts.js                   | pages-services-user-digital-digital-module                   |  33.14 kB |
+src_app_pages_services_enterprise_hr_hr_module_ts.js                       | pages-services-enterprise-hr-hr-module                       |  33.09 kB |
+src_app_pages_services_digital_mvp_mvp_module_ts.js                        | pages-services-digital-mvp-mvp-module                        |  32.91 kB |
+default-src_app_pages_common_testmonial-form_testmonial-form_module_ts.js  | pages-home-home-module                                       |  26.19 kB |
+src_app_pages_blogs_blogs_module_ts.js                                     | pages-blogs-blogs-module                                     |  24.39 kB |
+
+Build at: 2026-06-05T12:21:23.378Z - Hash: 079c81b9644bddac - Time: 5688ms
+
+** Angular Live Development Server is listening on localhost:4201, open your browser on http://localhost:4201/ **
+
+
+√ Compiled successfully.
+
+Initial Chunk Files                        | Names                        | Raw Size
+runtime.js                                 | runtime                      | 12.62 kB |
+
+Lazy Chunk Files                           | Names                        | Raw Size
+src_app_pages_careers_careers_module_ts.js | pages-careers-careers-module | 24.36 kB |
+
+25 unchanged chunks
+
+Build at: 2026-06-05T12:26:02.952Z - Hash: 76de7b97648a1995 - Time: 1439ms
+
+× Failed to compile.
+
+Initial Chunk Files                        | Names                        | Raw Size
+runtime.js                                 | runtime                      | 12.62 kB |
+
+Lazy Chunk Files                           | Names                        | Raw Size
+src_app_pages_careers_careers_module_ts.js | pages-careers-careers-module | 44.86 kB |
+
+25 unchanged chunks
+
+Build at: 2026-06-05T12:26:43.012Z - Hash: b588f7b3b7ddebec - Time: 440ms
+
+√ Compiled successfully.
+
+Initial Chunk Files                        | Names                        | Raw Size
+runtime.js                                 | runtime                      | 12.62 kB |
+
+Lazy Chunk Files                           | Names                        | Raw Size
+src_app_pages_careers_careers_module_ts.js | pages-careers-careers-module | 44.90 kB |
+
+25 unchanged chunks
+
+Build at: 2026-06-05T12:26:56.139Z - Hash: cbd3144ca0ff8a3c - Time: 354ms
+
+√ Compiled successfully.
