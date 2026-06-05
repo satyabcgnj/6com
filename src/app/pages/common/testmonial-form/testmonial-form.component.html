@@ -1,0 +1,68 @@
+<section class="testimonial-section">
+    <div class="container1">
+        <div class="top-bar">
+            <div class="left">
+                <span class="tag">CLIENTS FEEDBACK</span>
+                <h2 class="title" appTextSplitScroll>
+                    Strategic Services Ideal <br>
+                    For Businesses.
+                </h2>
+            </div>
+
+            <div class="right">
+                <p class="desc">
+                    Sed ut perspiciatis our unde omnis istes natus
+                    perspic iatis unde omnis iste perspiciatis.
+                </p>
+
+                <!-- <div class="btn-group-custom">
+                    <button class="text-btn">Learn More</button>
+                    <button class="icon-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                </div> -->
+
+            </div>
+        </div>
+
+        <div class="testimonial-wrapper">
+
+            <div class="side">
+                <div class="quote-icon"><img src="../../../../assets/images/icons/quote.png" alt="quote-image"></div>
+
+                <div class="nav">
+                    <button (click)="prev()"><i class="fa-solid fa-arrow-left-long"></i></button>
+                    <button (click)="next()"><i class="fa-solid fa-arrow-right-long"></i></button>
+                </div>
+            </div>
+
+            <div class="carousel">
+                <div class="track" [style.transform]="'translateX(-' + activeIndex * (cardWidth + gap) + 'px)'">
+
+                    <div class="card" *ngFor="let item of testimonials; let i = index"
+                        [class.active]="i === activeIndex">
+
+                        <div class="stars">
+                            <ng-container *ngFor="let star of [1,2,3,4,5]; let i = index">
+                                <i class="fa-star" [ngClass]="i < item.rating ? 'fa-solid' : 'fa-regular'">
+                                </i></ng-container>
+                        </div>
+
+                        <p class="text">
+                            {{ item.text }}
+                        </p>
+                        <hr>
+
+                        <div class="user">
+                            <img [src]="item.img" alt="user-img">
+                            <div>
+                                <h4>{{ item.name }}</h4>
+                                <span>{{ item.role }}</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

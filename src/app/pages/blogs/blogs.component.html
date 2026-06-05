@@ -1,0 +1,32 @@
+<section class="breadcrumb-hero">
+    <div class="content">
+        <h1>Blogs</h1>
+        <!-- <p><span></span> <a routerLink="/home">Home</a> <span></span> Blogs</p> -->
+    </div>
+</section>
+
+<!-- *\--------------------------------------------\* -->
+
+<section class="blog-section">
+    <div class="container">
+        <div class="blog-grid">
+            <div class="blog-card" *ngFor="let blog of blogs">
+                <div class="card_image">
+                    <img [src]="blog.image" alt="blog-image">
+                    <img [src]="blog.image" alt="blog-image">
+                </div>
+                <div class="content" >
+                    <div class="meta">
+                        <span class="category">Corporate</span>
+                        <span class="author">{{ blog.author }}</span>
+                    </div>
+                    <h3 (click)="learn_more()">{{ blog.title }} </h3>
+                    <div class="read-more">
+                        <span>Read More</span>
+                        <div class="arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

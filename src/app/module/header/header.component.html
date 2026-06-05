@@ -1,0 +1,115 @@
+<!-- ================= HEADER ================= -->
+
+<section id="Header" [ngClass]="{'scrolled': isScrolled}">
+    <div class="Nav_top">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                <img class="img_height" src="../../../assets/images/logo.png" alt="logo" [routerLink]="['/']">
+                <button class="navbar-toggler" type="button" (click)="toggleNavbar()">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item" (click)="redirectPage('/')"><a class="nav-link">Home</a></li>
+                        <li class="nav-item" (click)="redirectPage('/about-us')"><a class="nav-link">About Us</a></li>
+
+                        <li class="nav-item dropdown" (mouseenter)="isJobsOpen = true"
+                            (mouseleave)="isJobsOpen = false">
+
+                            <a class="nav-link">Services</a>
+                            <div class="mega-menu" [class.show]="isJobsOpen">
+                                <div class="mega-left">
+                                    <div class="service-card" *ngFor="let service of services"
+                                        [class.active]="activeService?.id === service.id"
+                                        (mouseenter)="setService(service)">
+                                        <div>
+                                            <h4>{{service.title}}</h4>
+                                            <p>{{service.desc}}</p>
+                                        </div>
+
+                                        <span class="icon"><i [class]="service.icon"></i></span>
+                                    </div>
+                                </div>
+
+                                <div class="mega-center">
+                                    <div class="menu-link" *ngFor="let menu of activeService?.menus"
+                                        [class.active]="activeContent?.id === menu.id" (mouseenter)="setContent(menu)"
+                                        (click)="redirect_to(menu)">
+                                        <img [src]="menu.image" alt="">
+                                        <span>{{menu.title}}</span>
+                                    </div>
+                                </div>
+
+                                <div class="mega-right">
+                                    <div class="content-box">
+                                        <h3>{{activeContent?.content?.title}}</h3>
+                                        <p>{{activeContent?.content?.desc}}</p>
+                                    </div>
+                                    <button class="circle-btn">
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="nav-item" (click)="redirectPage('/blogs')"><a class="nav-link">Blogs</a></li>
+                        <li class="nav-item" (click)="redirectPage('/contact-us')"><a class="nav-link">Contact Us</a>
+                        </li>
+
+                    </ul>
+
+                    <button class="navbtn primary-btn"><a href="tel:(201) 905-1126"> <i
+                                class="fa-solid fa-phone-volume"></i><span>Let's Talk</span></a></button>
+
+                    <div class="btn-group-custom" (click)="Apply_job()">
+                        <button class="text-btn">Get In Touch</button>
+                        <button class="icon-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+</section>
+
+<!-- ================= MOBILE OVERLAY ================= -->
+
+<div class="mobile-menu-overlay" [class.active]="isCollapsed" (click)="isCollapsed = false">
+</div>
+
+<div class="mobile-menu" [class.active]="isCollapsed">
+
+    <div class="mobile-menu-top">
+        <img class="mobile-logo" src="../../../assets/images/logo.png" alt="logo">
+        <button class="close-btn" (click)="isCollapsed = false">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <ul class="mobile-nav">
+        <li (click)="redirectPage('/')"><a>Home</a></li>
+        <li (click)="redirectPage('/about-us')"><a>About Us</a></li>
+        <li class="mobile-dropdown">
+            <div class="dropdown-title" (click)="mobileServiceOpen = !mobileServiceOpen">
+                <span>Services</span>
+                <i class="fa-solid" [ngClass]="mobileServiceOpen ? 'fa-minus' : 'fa-plus'"></i>
+            </div>
+
+            <div class="mobile-dropdown-menu" [class.active]="mobileServiceOpen">
+                <div class="mobile-service-card" *ngFor="let service of services">
+                    <div class="service-title">{{service.title}}</div>
+                    <div class="submenu">
+                        <div class="submenu-item" *ngFor="let menu of service.menus" (click)="redirect_to(menu)">
+                            <!-- <img [src]="menu.image" alt=""> -->
+                            <span>{{menu.title}}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li (click)="redirectPage('/blogs')"><a>Blogs</a></li>
+        <li (click)="redirectPage('/contact-us')"><a>Contact Us</a> </li>
+    </ul>
+
+</div>

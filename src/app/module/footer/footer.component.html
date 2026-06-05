@@ -1,0 +1,86 @@
+<section class="startup-banner">
+  <div class="banner-overlay"></div>
+  <div class="container">
+    <div class="banner-content">
+      <div class="left-content">
+        <h1>Interested to <br>talk to us?</h1>
+      </div>
+
+      <div class="right-content">
+        <div class="btn-group-custom" (click)="Apply_job()">
+          <button class="text-btn">Get In Touch</button>
+          <button class="icon-btn"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================== -->
+<footer class="footer-section">
+  <div class="container">
+
+    <div class="footer-top">
+
+      <div class="footer-left">
+        <img src="assets/images/logo.png" class="logo" alt="logo"/>
+
+        <h2>
+          At 6com, we design, build, and market powerful digital solutions that help businesses thrive in today’s
+          competitive world.
+        </h2>
+      </div>
+
+      <div class="footer-right">
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li (click)="redirect('/about-us')">About Us</li>
+            <li (click)="redirect('/blogs')">Blogs</li>
+            <li (click)="redirect('/contact-us')">Contact Us</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <ul>
+            <li (click)="redirect('/services/digital-engineering/product-platform-engineering')">Digital Engineering
+            </li>
+            <li (click)="redirect('/services/enterprise-automation/workflow-automation')">Enterprise Automation</li>
+            <li (click)="redirect('/services/user-experience/corporate-brand-strategy')">User Experience</li>
+            <li (click)="redirect('/services/staffing-solutions/strategic-it-staffing')">Staffing Solutions</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Address:</h4>
+          <p>
+            15 Corporate Pl S Suite # 210,<br> Piscataway, NJ,
+            United States
+          </p>
+
+          <h4 class="mt">Contact:</h4>
+          <p style="text-decoration: underline;"><a href="tel:(201) 905-1126">(201) 905-1126</a></p>
+          <p style="text-decoration: underline;"><a href="mailto:info@6com.us">info@6com.us</a></p>
+        </div>
+      </div>
+    </div>
+    <hr>
+
+    <div class="footer-bottom">
+      <p>
+        Copyright © {{YEAR}} | All rights Reserved by 6COM
+      </p>
+      <div class="social-icons">
+        <a href="https://x.com/i/flow/login?lang=en" target="_blank"><i
+              class="fa-brands fa-twitter"></i></a>
+        <a href="https://www.linkedin.com/company/6comservices/?viewAsMember=true" target="_blank"><i
+              class="fa-brands fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/6com.us_?igsh=MW02aXdiY3gwa2xodg%3D%3D&utm_source=qr"
+            target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+  </div>
+</footer>

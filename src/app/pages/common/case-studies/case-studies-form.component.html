@@ -1,0 +1,21 @@
+<section class="case-studies" #caseSection>
+
+  <h2 class="title" #zoomTitle>
+    Client Spotlights
+  </h2>
+
+  <div class="grid grid_one">
+    <div class="card card_one" *ngFor="let item of caseStudies" [ngClass]="item.size">
+      <div class="image-box">
+        <img [src]="item.image" [alt]="item.title">
+      </div>
+
+      <div class="content">
+        <div class="top" (click)="learn_more(item.title)">
+          <h3>{{ item.title }}</h3>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>

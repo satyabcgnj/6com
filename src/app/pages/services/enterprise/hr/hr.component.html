@@ -1,0 +1,143 @@
+<section class="breadcrumb-hero">
+    <div class="content">
+        <h1>HR & Onboarding Automation</h1>
+    </div>
+</section>
+
+<section class="tabs-section">
+    <div class="tabs-container">
+        <div class="tab-item" *ngFor="let tab of tabs; let i = index" [class.active]="activeIndex === i"
+            (click)="scrollToSection(tab.id, i)">{{ tab.label }}
+        </div>
+    </div>
+</section>
+
+<!-- *\---------------------------------------------------\* -->
+
+<section class="foundation-section" id="foundation">
+    <div class="container">
+        <div class="top-content">
+            <div class="left-content">
+                <h2 class="title" appTextSplitScroll>Build a High-Performance <br>Workforce from Day One</h2>
+                <h2 class="title_two" appTextSplitScroll>Build a High-<br>Performance Workforce<br>from Day One</h2>
+            </div>
+            <div class="right-content">
+                <p>
+                    Manual HR processes can slow hiring, create inconsistencies, and impact employee experience.
+                    Organizations need systems that are efficient, scalable, and designed to support workforce growth.
+                </p>
+            </div>
+        </div>
+        <div class="image-wrapper">
+            <img src="../../../../../assets/images/services/04.jpeg" alt="foundation" />
+        </div>
+    </div>
+</section>
+
+<!-- *\---------------------------------------------------\* -->
+
+<section class="features-section" #featureSection id="features">
+    <div class="container">
+        <div class="heading">
+            <span class="tag">Key Differentiators</span>
+            <h2 class="title" appTextSplitScroll>Create Frictionless Employee <br>Journeys at Scale</h2>
+            <h2 class="title_two" appTextSplitScroll>Create Frictionless<br>Employee Journeys<br>at Scale</h2>
+
+            <p class="desc">We help businesses automate HR and onboarding workflows to deliver structured, consistent,
+                and engaging employee experiences. From hiring to onboarding and beyond, we enable you to reduce
+                administrative effort, improve efficiency, and empower your workforce from day one. </p>
+        </div>
+
+        <div class="cards">
+            <div class="card" *ngFor="let item of cards">
+
+                <div class="icon">
+                    <img [src]="item.icon" alt="Differentiators">
+                </div>
+                <h3>{{ item.title }}</h3>
+                <p>{{ item.desc }}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- *\--------------------------------------------------------------\* -->
+
+<section class="about-company" #counterSection id="about">
+    <div class="container">
+
+        <div class="about-image">
+            <img src="../../../../../assets/images/services/35.jpg" alt="about-company">
+        </div>
+        <div class="about-content">
+            <span class="tag">Performance Metrics</span>
+            <h2 class="title" appTextSplitScroll>Proven Results.<br>Quantified Impact.</h2>
+            <p class="desc">From accelerating time-to-market to optimizing operations, our solutions are designed to
+                deliver high-impact outcomes that translate into real business advantage.</p>
+
+            <div class="counter-wrapper">
+                <div class="counter-card" *ngFor="let item of counters">
+                    <h3>{{ item.current }}{{ item.suffix }}</h3>
+                    <h6>{{ item.label }}</h6>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- *\-----------------------------------------------\ -->
+
+<section class="service-section" id="services">
+    <div class="container">
+
+        <div class="heading">
+            <span class="tag">Capabilities</span>
+            <h2 class="title" appTextSplitScroll>Comprehensive HR & Onboarding <br>Automation Solutions</h2>
+            <h2 class="title_two" appTextSplitScroll>Comprehensive HR &<br>Onboarding Automation<br>Solutions</h2>
+        </div>
+
+         <div class="cards">
+            <div class="service-card" *ngFor="let item of services; let i = index">
+                <div class="content">
+                    <h3>{{item.title}}</h3>
+                    <p>{{item.desc}}</p>
+                    <a class="read-more">
+                        View More
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ======================================================================================= -->
+<section class="portfolio-section" id="portfolio">
+    <div class="container">
+        <div class="portfolio-wrapper">
+            <div class="portfolio-left">
+                <span class="tag">EXPLORE OUR BLOGS</span>
+                <h2 class="title" appTextSplitScroll>Strategic Services<br>Ideal For Businesses.</h2>
+                <p class="desc"> Our team is always available to address your concerns. </p>
+            </div>
+
+            <div class="portfolio-right">
+                <div class="portfolio-card" #portfolioCard *ngFor="let card of portfolioCards">
+                    <div class="card-image">
+                        <img [src]="card.image" alt="Spotlights">
+                    </div>
+
+                    <div class="card-content" (click)="learn_more(card.title)">
+                        <span class="year">[{{card.year}}]</span>
+                        <h3>{{card.title}} </h3>
+                        <button class="arrow-btn">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

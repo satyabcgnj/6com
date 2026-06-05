@@ -1,0 +1,145 @@
+<section class="breadcrumb-hero">
+    <div class="content">
+        <h1>Workflow Automation</h1>
+    </div>
+</section>
+
+<section class="tabs-section">
+    <div class="tabs-container">
+        <div class="tab-item" *ngFor="let tab of tabs; let i = index" [class.active]="activeIndex === i"
+            (click)="scrollToSection(tab.id, i)">{{ tab.label }}
+        </div>
+    </div>
+</section>
+
+<!-- *\---------------------------------------------------\* -->
+
+<section class="foundation-section" id="foundation">
+    <div class="container">
+        <div class="top-content">
+            <div class="left-content">
+                <h2 class="title" appTextSplitScroll>Streamline Operations with <br>Intelligent Workflow Automation</h2>
+                <h2 class="title_two" appTextSplitScroll>Streamline Operations<br>with Intelligent<br>Workflow Automation</h2>
+            </div>
+            <div class="right-content">
+                <p>
+                    Manual workflows create bottlenecks, increase errors, and slow down decision-making. Modern
+                    organizations need processes that are efficient, connected, and built for speed.
+                </p>
+            </div>
+        </div>
+        <div class="image-wrapper">
+            <img src="../../../../../assets/images/services/12.jpeg" alt="foundation" />
+        </div>
+    </div>
+</section>
+
+<!-- *\---------------------------------------------------\* -->
+
+<section class="features-section" #featureSection id="features">
+    <div class="container">
+        <div class="heading">
+            <span class="tag">Key Differentiators</span>
+            <h2 class="title" appTextSplitScroll>Transform Processes into Seamless, <br>Automated Workflows </h2>
+            <h2 class="title_two" appTextSplitScroll>Transform Processes<br>into Seamless,<br>Automated Workflows </h2>
+            <p class="desc">We help businesses automate end-to-end workflows to eliminate inefficiencies and enable
+                faster execution, improved accuracy, and greater operational visibility. By integrating systems and
+                streamlining processes, we empower you to focus on high-value work while automation drives consistency
+                and scale. </p>
+        </div>
+
+        <div class="cards">
+            <div class="card" *ngFor="let item of cards">
+
+                <div class="icon">
+                    <img [src]="item.icon" alt="Differentiators">
+                </div>
+                <h3>{{ item.title }}</h3>
+                <p>{{ item.desc }}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- *\--------------------------------------------------------------\* -->
+
+<section class="about-company" #counterSection id="about">
+    <div class="container">
+
+        <div class="about-image">
+            <img src="../../../../../assets/images/services/26.jpg" alt="about-company">
+        </div>
+        <div class="about-content">
+            <span class="tag">Performance Metrics</span>
+            <h2 class="title" appTextSplitScroll>Proven Results.<br>Quantified Impact.</h2>
+            <p class="desc">From accelerating time-to-market to optimizing operations, our solutions are designed to
+                deliver high-impact outcomes that translate into real business advantage.</p>
+
+           <div class="counter-wrapper">
+                <div class="counter-card" *ngFor="let item of counters">
+                    <h3>{{ item.current }}{{ item.suffix }}</h3>
+                    <h6>{{ item.label }}</h6>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- *\-----------------------------------------------\ -->
+
+<section class="service-section" id="services">
+    <div class="container">
+
+        <div class="heading">
+            <span class="tag">Capabilities</span>
+            <h2 class="title" appTextSplitScroll> Comprehensive Workflow <br>Automation Solutions </h2>
+            <h2 class="title_two" appTextSplitScroll> Comprehensive<br>Workflow Automation<br>Solutions </h2>
+        </div>
+
+       <div class="cards">
+            <div class="service-card" *ngFor="let item of services; let i = index">
+                <div class="content">
+                    <h3>{{item.title}}</h3>
+                    <p>{{item.desc}}</p>
+                    <a class="read-more">
+                        View More
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ======================================================================================= -->
+
+<section class="portfolio-section" id="portfolio">
+  <div class="container">
+    <div class="portfolio-wrapper">
+       <div class="portfolio-left">
+                <span class="tag">Client Spotlights</span>
+                <h2 class="title" appTextSplitScroll>Real Challenges.<br>Engineered Outcomes</h2>
+                <p class="desc"> Explore how we tackle complex problems and deliver results that drive business
+                    performance.</p>
+            </div>
+
+      <div class="portfolio-right">
+        <div class="portfolio-card" #portfolioCard *ngFor="let card of portfolioCards">
+          <div class="card-image">
+            <img [src]="card.image" alt="Spotlights">
+          </div>
+
+          <div class="card-content" (click)="learn_more(card.title)">
+            <span class="year">[{{card.year}}]</span>
+            <h3>{{card.title}} </h3>
+            <button class="arrow-btn">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

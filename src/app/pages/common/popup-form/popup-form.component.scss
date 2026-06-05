@@ -1,0 +1,59 @@
+#popup {
+  background: #c5e7fa;
+  border-radius: 10px;
+}
+
+.top-right {
+  position: absolute;
+  top: 14px;
+  right: 20px;
+  cursor: pointer;
+}
+
+.contact-form {
+  padding: 30px 40px 40px;
+  border-radius: 12px;
+}
+
+.contact-form h3 {
+  color: var(--color-black);
+  font-size: 32px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+
+  &::placeholder {
+    font-size: 14px;
+  }
+}
+
+textarea {
+  height: 140px;
+  margin-top: 16px;
+  resize: none;
+}
+
+@media (max-width: 576px) {
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 25px;
+  }
+}
+

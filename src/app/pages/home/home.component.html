@@ -1,0 +1,281 @@
+<!-- <section class="hero">
+  <div class="overlay"></div>
+  <div class="container hero-content">
+    <h1>Accelerate Your <br> Digital Road map</h1>
+    <h5 class="sub_tag"> At 6COM, we bridge the gap between complex business challenges and high-performance digital
+      solutions.</h5>
+    <div class="btn-group-custom btn_animation">
+      <button class="text-btn">Learn More</button>
+      <button class="icon-btn"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section> -->
+
+
+<section class="hero">
+  <video #myVideo autoplay muted loop playsinline class="bg-video">
+    <source src="../../../assets/images/main_video.mp4" type="video/mp4">
+  </video>
+  <div class="overlay"></div>
+  <div class="container hero-content">
+    <h1>Accelerate Your<br>Digital Road map</h1>
+    <h5 class="sub_tag">
+      At 6COM, we bridge the gap between complex business challenges
+      and high-performance digital solutions.
+    </h5>
+    <div class="btn-group-custom btn_animation" (click)="Apply_job()">
+      <button class="text-btn">Learn More</button>
+      <button class="icon-btn"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- *\--------------------------------------------------\* -->
+
+<div class="logo-wrapper">
+
+  <div class="left-content">
+    <h2>Our Partners</h2>
+  </div>
+
+  <div class="logo-slider">
+    <div class="logo-track">
+
+      <ng-container *ngFor="let logo of logos">
+        <img [src]="logo" alt="brand-logo" />
+      </ng-container>
+
+      <ng-container *ngFor="let logo of logos">
+        <img [src]="logo" alt="brand-logo" />
+      </ng-container>
+
+    </div>
+  </div>
+</div>
+
+<!-- *\---------------------------------------------------\* -->
+
+<section class="features">
+  <div class="container">
+    <div class="heading">
+      <span class="tag">Key Differentiators</span>
+      <h2 class="title" appTextSplitScroll>Strategic Digital Transformation.<br>Quantifiable Business Impact.
+      </h2>
+      <h2 class="title_two" appTextSplitScroll>Strategic Digital <br> Transformation. <br>Quantifiable  Business <br> Impact.
+      </h2>
+    </div>
+
+    <div class="cards">
+      <div class="card" *ngFor="let item of cards">
+
+        <div class="icon">
+          <img [src]="item.icon" alt="feature-iocn">
+        </div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- *\--------------------------- Marquee------------------------------\* -->
+<!-- 
+<div class="marquee-container">
+  <div class="marquee-track">
+    <div class="marquee-content">
+      <span class="item" *ngFor="let s of marquee">
+        <i class="fa-solid fa-star-of-life"></i> <span>{{s.title}}</span>
+      </span>
+
+      <span class="item" *ngFor="let s of marquee">
+        <i class="fa-solid fa-star-of-life"></i> <span>{{s.title}}</span>
+      </span>
+    </div>
+  </div>
+</div> -->
+
+<!-- *\-----------------------------------------------------------\* -->
+
+<section class="about">
+  <div class="container">
+    <div class="wrapper">
+
+      <div class="left">
+        <img src="../../../assets/images/home/09.JPG" alt="about" />
+
+        <div class="overlay">
+          <div class="percent-box">
+            <span class="small">More than</span>
+            <h2>95%</h2>
+            <p>Satisfied Clients</p>
+          </div>
+
+          <div class="text-box">
+            <p>
+              Beyond development, we serve as a vital talent partner,
+              providing specialized IT Staffing to help organizations scale
+              their internal capabilities with vetted, elite professionals.
+            </p>
+
+            <div class="btn-group-custom" (click)="Apply_job()">
+              <button class="text-btn">Get In Touch</button>
+              <button class="icon-btn"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+
+        <span class="tag">who we are </span>
+
+        <h2 class="title" appTextSplitScroll>From challenge our best<br>opportunities expertise<br>& real success.
+        </h2>
+
+        <div class="grid">
+
+          <div class="card card_one">
+            <div class="icon"><img src="../../../assets/images/icons/icon4.svg" alt="icon"></div>
+            <h4>Our mission</h4>
+            <p>
+              To empower enterprises by delivering high-performance
+              technology solutions and elite technical talent.
+            </p>
+          </div>
+
+          <div class="card card_two">
+            <div class="icon"><img src="../../../assets/images/icons/icon5.svg" alt="icon"></div>
+            <h4>Our vision</h4>
+            <p>
+              To set the standard for technology and talent to
+              drive sustainable innovation.
+            </p>
+          </div>
+
+          <div class="card highlight">
+            <div class="icon big"><img src="../../../assets/images/icons/award.png" alt="award-img"></div>
+            <h4>18+ Years</h4>
+            <p>Of Consulting Experience.</p>
+          </div>
+
+          <div class="card image">
+            <img src="../../../assets/images/home/about-small.jpg" alt="team" />
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- *\----------------------------------------------------------------\* -->
+
+<section class="services-section">
+
+  <div class="container">
+
+    <div class="top-bar">
+      <div class="left">
+        <span class="tag">Our Capabilities</span>
+        <h2 class="title" appTextSplitScroll>Solutions Designed to<br>Scale Your Impact
+        </h2>
+      </div>
+
+      <div class="right">
+        <div class="btn-group-custom" (click)="Apply_job()">
+          <button class="text-btn">Get In Touch</button>
+          <button class="icon-btn">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-list">
+
+      <div class="service-item" #serviceCard *ngFor="let s of services">
+        <div class="img-box"><img [src]="s.img" alt="service-img"></div>
+        <div class="content">
+          <h3>{{s.title}}</h3>
+        </div>
+
+        <div class="desc">
+          <ul>
+            <li *ngFor="let point of s.points">
+              <a [routerLink]="point.route">
+                {{ point.name }}
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="arrow">
+          <i class="fa-solid fa-arrow-right"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- *\--------------------------------------------------------------------\* -->
+
+<section class="hex-section" #counterSection>
+  <div class="container">
+    <h5 class="tag">REASON TO CHOOSE US</h5>
+    <h1 class="title" appTextSplitScroll>Growth Powered by 6COM</h1>
+    <h1 class="title_two" appTextSplitScroll>Growth Powered by <br>6COM</h1>
+    <div class="hex-wrapper">
+      <div class="hex-item" *ngFor="let item of stats; let i = index">
+        <div class="icon">
+          <img [src]="item.icon" alt="choose-us">
+        </div>
+        <div class="hex-card">
+          <h2>{{ item.value }}{{item.key}}</h2>
+          <p>{{ item.label }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- *\-------------------------------------------------------------------------------\* -->
+
+<!-- <app-testmonial-form></app-testmonial-form> -->
+
+<app-case-studies-form></app-case-studies-form>
+
+<!-- *\-------------------------------------------------------------------------------\* -->
+
+
+<section class="portfolio-section" id="portfolio">
+  <div class="container">
+    <div class="portfolio-wrapper">
+      <div class="portfolio-left">
+        <span class="tag">EXPLORE OUR BLOGS</span>
+        <h2 class="title" appTextSplitScroll>Real Challenges.<br>Engineered Outcomes</h2>
+
+        <p class="desc"> Explore how we tackle complex problems and deliver results that drive business performance.</p>
+      </div>
+
+      <div class="portfolio-right">
+        <div class="portfolio-card" #portfolioCard *ngFor="let card of portfolioCards">
+          <div class="card-image">
+            <img [src]="card.image" alt="blog-img">
+          </div>
+
+          <div class="card-content" (click)="learn_more(card.title)">
+            <span class="year">[{{card.year}}]</span>
+            <h3>{{card.title}} </h3>
+            <button class="arrow-btn">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

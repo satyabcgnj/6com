@@ -1,0 +1,57 @@
+<ng-template #contactview_popup>
+
+    <div id="popup">
+        <div class="top-right">
+            <i class="fa fa-times" (click)="Close()">
+            </i>
+        </div>
+
+        <div class="contact-form">
+            <h3>Let's Get in Touch</h3>
+            <form [formGroup]="contact_Form">
+
+                <div class="form-grid">
+                    <div>
+                        <input type="text" placeholder="Your Name" formControlName="name">
+                        <div *ngIf="Submitted && this.contact_Form.get('name')?.hasError('required')"
+                            class="invalid_feedback">
+                            Your name is required.</div>
+                    </div>
+
+                    <div>
+                        <input type="text" placeholder="Email Address" formControlName="email">
+                        <div *ngIf="Submitted && this.contact_Form.get('email')?.hasError('required')"
+                            class="invalid_feedback">
+                            Email address is required.</div>
+                        <div *ngIf="Submitted && this.contact_Form.get('email')?.hasError('pattern')"
+                            class="invalid_feedback"> Email must be a valid email address</div>
+                    </div>
+
+                    <div>
+                        <input type="tel" placeholder="Contact number" formControlName="mobile" maxlength="10">
+                        <div *ngIf="Submitted && this.contact_Form.get('mobile')?.hasError('required')"
+                            class="invalid_feedback">
+                            Contact number is required.</div>
+                            <div *ngIf="Submitted && this.contact_Form.get('mobile')?.hasError('pattern')"
+                            class="invalid_feedback"> Only numeric values are allowed</div>
+                    </div>
+
+                    <div>
+                        <input type="text" placeholder="How can i help you?" formControlName="help">
+                        <div *ngIf="Submitted && this.contact_Form.get('help')?.hasError('required')"
+                            class="invalid_feedback">
+                            This field is required.</div>
+                    </div>
+                </div>
+
+                <textarea placeholder="Comments" formControlName="Msg"></textarea>
+
+                <div class="btn-group-custom btn_animation mt-4" (click)="Submit()">
+                    <button class="text-btn">Submit</button>
+                    <button class="icon-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</ng-template>
