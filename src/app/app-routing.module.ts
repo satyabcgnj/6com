@@ -12,7 +12,6 @@ const routes: Routes = [
       { path: 'blog-details/:blog-name', loadChildren: () => import('./pages/blog-details/blog-details.module').then(m => m.BlogDetailsModule) },
       { path: 'contact-us', loadChildren: () => import('./pages/contactus/contactus.module').then(m => m.ContactusModule) },
       { path: 'about-us', loadChildren: () => import('./pages/aboutus/aboutus.module').then(m => m.AboutusModule) },
-      { path: 'careers', loadChildren: () => import('./pages/careers/careers.module').then(m => m.CareersModule) },
 
       { path: 'services/digital-engineering/product-platform-engineering', loadChildren: () => import('./pages/services/digital/product/product.module').then(m => m.ProductModule) },
       { path: 'services/digital-engineering/application-modernizationg', loadChildren: () => import('./pages/services/digital/application/application.module').then(m => m.ApplicationModule) },
